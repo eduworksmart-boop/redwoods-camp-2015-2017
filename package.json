@@ -1,0 +1,8 @@
+{
+  "name": "redwoods-camp-2015-2017",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "deploy": "cf deploy public"
+  }
+}
