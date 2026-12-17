@@ -1,0 +1,22 @@
+# 環境變數與金鑰
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+token*.json
+
+# 系統與暫存檔
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+tmp/
+raw_photos/
+
+# Cloudflare 本地狀態
+.cloudflare/
+.wrangler/
+
+# Node
+node_modules/
