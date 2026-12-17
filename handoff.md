@@ -3,7 +3,7 @@
 - **更新時間**：2026-12-17 13:32（Asia/Taipei）
 - **正式上線網址**：https://redwoods-camp-2015-2017.eduworksmart.workers.dev
 - **Cloudflare 版本 ID**：`58aa4e55-ca57-4c22-9260-d5b2ec4b8a30`
-- **Push 狀態**：本地 Git `main` 分支已提交（尚未設定遠端 GitHub repository）
+- **Push 狀態**：已建立公開 GitHub 儲存庫並推送至 `origin/main`（https://github.com/eduworksmart-boop/redwoods-camp-2015-2017 ）
 
 ## 今日完成內容
 1. **專案初始化**：建立 `AGENTS.md`、`ANTIGRAVITY.md`、`README.md`、`.gitignore`、`package.json` 與 Obsidian 專案駕駛艙。
