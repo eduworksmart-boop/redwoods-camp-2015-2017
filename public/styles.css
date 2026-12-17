@@ -437,6 +437,66 @@ img {
   transform: translateY(-2px);
 }
 
+/* Studio Classroom Core Leaders */
+.leaders-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.35fr;
+  gap: 20px;
+}
+
+.leader-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-line);
+  border-top: 4px solid var(--teal-accent);
+  border-radius: var(--radius);
+  padding: 22px 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+.leader-card-with-photo {
+  display: grid;
+  grid-template-columns: 170px 1fr;
+  gap: 20px;
+  align-items: center;
+}
+
+.leader-photo {
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--border-line);
+}
+
+.leader-photo img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.leader-badge {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--teal-accent);
+  background: var(--bg-soft);
+  padding: 3px 10px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+
+.leader-card h4 {
+  margin: 0 0 8px;
+  font-size: 1.25rem;
+  color: var(--forest-dark);
+}
+
+.leader-card p {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  line-height: 1.65;
+}
+
 /* Principals Block */
 .principals-block {
   margin-top: 48px;
@@ -1022,6 +1082,7 @@ img {
   .press-grid {
     grid-template-columns: repeat(2, 1fr);
   }
+  .leaders-grid,
   .roots-layout,
   .year-card,
   .veins-grid,
@@ -1034,7 +1095,8 @@ img {
 @media (max-width: 760px) {
   .portal-callout,
   .principals-grid,
-  .press-grid {
+  .press-grid,
+  .leader-card-with-photo {
     grid-template-columns: 1fr;
     flex-direction: column;
     align-items: flex-start;
