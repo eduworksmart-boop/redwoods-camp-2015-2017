@@ -698,6 +698,88 @@ img {
   color: var(--forest-mid);
 }
 
+/* Press & Media Coverage */
+.press-intro {
+  text-align: center;
+  max-width: 720px;
+  margin: -18px auto 34px;
+  color: var(--text-muted);
+}
+
+.press-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.press-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.press-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.press-trigger {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: none;
+  background: #f0f2ef;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.press-trigger img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform 0.3s;
+}
+
+.press-card:hover .press-trigger img {
+  transform: scale(1.03);
+}
+
+.press-source {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background: rgba(22, 58, 44, 0.9);
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+.press-body {
+  padding: 16px 18px 20px;
+}
+
+.press-body h4 {
+  margin: 0 0 6px;
+  font-size: 1.04rem;
+  color: var(--forest-dark);
+}
+
+.press-body p {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
 /* Gallery */
 .gallery-filters {
   display: flex;
@@ -936,7 +1018,8 @@ img {
   .metrics-grid {
     grid-template-columns: repeat(2, 1fr);
   }
-  .principals-grid {
+  .principals-grid,
+  .press-grid {
     grid-template-columns: repeat(2, 1fr);
   }
   .roots-layout,
@@ -950,7 +1033,8 @@ img {
 
 @media (max-width: 760px) {
   .portal-callout,
-  .principals-grid {
+  .principals-grid,
+  .press-grid {
     grid-template-columns: 1fr;
     flex-direction: column;
     align-items: flex-start;

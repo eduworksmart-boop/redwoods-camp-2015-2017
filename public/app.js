@@ -61,10 +61,6 @@ document.addEventListener('DOMContentLoaded', () => {
   let activeTriggers = [];
   let currentIndex = 0;
 
-  function updateActiveTriggers() {
-    activeTriggers = Array.from(document.querySelectorAll('.gallery-item:not(.is-hidden) .gallery-trigger'));
-  }
-
   function showSlide(index) {
     if (!activeTriggers.length) return;
     currentIndex = (index + activeTriggers.length) % activeTriggers.length;
@@ -76,7 +72,17 @@ document.addEventListener('DOMContentLoaded', () => {
 
   document.querySelectorAll('.gallery-trigger').forEach((trigger) => {
     trigger.addEventListener('click', () => {
-      updateActiveTriggers();
+      activeTriggers = Array.from(document.querySelectorAll('.gallery-item:not(.is-hidden) .gallery-trigger'));
+      const idx = activeTriggers.indexOf(trigger);
+      showSlide(idx >= 0 ? idx : 0);
+      lightbox.hidden = false;
+      document.body.style.overflow = 'hidden';
+    });
+  });
+
+  document.querySelectorAll('.press-trigger').forEach((trigger) => {
+    trigger.addEventListener('click', () => {
+      activeTriggers = Array.from(document.querySelectorAll('.press-trigger'));
       const idx = activeTriggers.indexOf(trigger);
       showSlide(idx >= 0 ? idx : 0);
       lightbox.hidden = false;
